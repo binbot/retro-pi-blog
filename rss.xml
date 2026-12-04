@@ -5,8 +5,15 @@
     <link>https://binbot.dev/blog/</link>
     <description>A lightweight digital outpost hosted on a retro Raspberry Pi.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:52:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:00:33 GMT</lastBuildDate>
     <atom:link href="https://binbot.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>daily listening habits: December 03, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-03-daily-listening.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-03-daily-listening.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
+    </item>
     <item>
       <title>daily listening habits: December 02, 2026</title>
       <link>https://binbot.dev/posts/2026-12-02-daily-listening.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://binbot.dev/posts/2026-11-19-daily-listening.html</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
-    </item>
-    <item>
-      <title>daily yoga practice: November 18, 2026</title>
-      <link>https://binbot.dev/posts/2026-11-18-daily-yoga.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-18-daily-yoga.html</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Daily yoga practice log (34m, 123 poses + 10m meditation) recorded from Down Dog.</description>
     </item>
   </channel>
 </rss>
