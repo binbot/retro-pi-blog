@@ -36,7 +36,7 @@ While mixing, I preheated both the first-rise mixing bowl and the two baking tin
 
 ## Proofing & Bake
 
-The first rise in the oven proofer went well—I got distracted and let it go an extra half hour to hit 2.5 hours total, though that ended up matching the bulk proof timing from Batch #7 and Batch #8. The second rise took 1.5 hours, which is a half hour longer than the recipe states. They turned out well, though not quite as tall as last batch—so no king-sized sammies this time.
+The first rise in the oven proofer went well, though I got distracted and let it go an extra half hour to hit 2.5 hours total, though that ended up matching the bulk proof timing from Batch #7 and Batch #8. The second rise took 1.5 hours, which is a half hour longer than the recipe states. They turned out well, though not quite as tall as last batch. No king-sized sammies this time.
 
 ![ok height](/media/second_rise8.jpg)
 
