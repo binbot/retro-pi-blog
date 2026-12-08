@@ -22,7 +22,7 @@ Previous entries in the series:
 
 Batch #9 is in the books, sticking with the exact same ingredient lineup and process that worked so well in Batch #7 and Batch #8.
 
-The Setup & Variables
+## The Setup & Variables
 
 I kept all the ingredients and prep steps consistent with the last two batches:
 - Flour: 100% [King Arthur Unbleached All-Purpose Flour](https://www.kingarthurbaking.com/products/unbleached-all-purpose-flour)
@@ -34,7 +34,7 @@ Just like last time, I added the flour first, followed by instant yeast, salt, c
 
 While mixing, I preheated both the first-rise mixing bowl and the two baking tins in the oven proofer.
 
-Proofing & Bake
+## Proofing & Bake
 
 The first rise in the oven proofer went well—I got distracted and let it go an extra half hour to hit 2.5 hours total, though that ended up matching the bulk proof timing from Batch #7 and Batch #8. The second rise took 1.5 hours, which is a half hour longer than the recipe states. They turned out well, though not quite as tall as last batch—so no king-sized sammies this time.
 
@@ -48,7 +48,7 @@ Here's the buttered shot:
 
 ![buttered](/media/buttered8.jpg)
 
-Results & Score
+## Results & Score
 
 The bread came out fine as the images show. It has a nice, light, and fluffy texture, okay height, and great taste, though it's still not quite the prime of the bunch.
 
