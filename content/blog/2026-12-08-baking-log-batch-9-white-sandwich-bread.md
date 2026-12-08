@@ -57,7 +57,7 @@ Here's the obligatory crumb shot on the board:
 ![crumb shot](/media/slices8.jpg)
 
 - Score: 8/10
-- Notes: Nice, light, and fluffy texture with great taste and okay height—solid loaves overall, even if they didn't hit the peak rise of the last batch.
+- Notes: Nice, light, and fluffy texture with great taste and okay height. Solid loaves overall, even if they didn't hit the peak rise of the last batch.
 
 Until next time, bake on.
 
