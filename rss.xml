@@ -5,8 +5,15 @@
     <link>https://binbot.dev/blog/</link>
     <description>A lightweight digital outpost hosted on a retro Raspberry Pi.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:12:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:49:36 GMT</lastBuildDate>
     <atom:link href="https://binbot.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>daily yoga practice: December 08, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-08-daily-yoga.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-08-daily-yoga.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Daily yoga practice log (24m, 99 poses + 17m meditation) recorded from Down Dog.</description>
+    </item>
     <item>
       <title>Baking Log: Batch #9 (White Sandwich Bread)</title>
       <link>https://binbot.dev/posts/baking-log-batch-9-white-sandwich-bread.html</link>
@@ -138,13 +145,6 @@
       <link>https://binbot.dev/posts/2026-11-23-daily-listening.html</link>
       <guid isPermaLink="true">https://binbot.dev/posts/2026-11-23-daily-listening.html</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
-    </item>
-    <item>
-      <title>daily listening habits: November 22, 2026</title>
-      <link>https://binbot.dev/posts/2026-11-22-daily-listening.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-22-daily-listening.html</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
   </channel>
