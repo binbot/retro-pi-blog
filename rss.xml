@@ -5,21 +5,14 @@
     <link>https://binbot.dev/blog/</link>
     <description>A lightweight digital outpost hosted on a retro Raspberry Pi.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:47:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:48:23 GMT</lastBuildDate>
     <atom:link href="https://binbot.dev/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Baking Log: Batch #9 (White Sandwich Bread)</title>
-      <link>https://binbot.dev/posts/baking-log-batch-9-white-sandwich-bread.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/baking-log-batch-9-white-sandwich-bread.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Previous entries in the series: Batch #9 is in the books, sticking with the exact same ingredient lineup and process that worked so well in Batch #7 and Batch #8.</description>
-    </item>
-    <item>
-      <title>daily yoga practice: December 08, 2026</title>
-      <link>https://binbot.dev/posts/2026-12-08-daily-yoga.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-08-daily-yoga.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Daily yoga practice log (24m, 99 poses + 17m meditation) recorded from Down Dog.</description>
+      <title>daily yoga practice: December 09, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-09-daily-yoga.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-09-daily-yoga.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Daily yoga practice log (32m, 101 poses + 17m meditation) recorded from Down Dog.</description>
     </item>
     <item>
       <title>daily listening habits: December 08, 2026</title>
@@ -29,11 +22,25 @@
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
     <item>
-      <title>Baking Log: Batch #8 (White Sandwich Bread)</title>
-      <link>https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</guid>
+      <title>daily yoga practice: December 08, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-08-daily-yoga.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-08-daily-yoga.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Daily yoga practice log (24m, 99 poses + 17m meditation) recorded from Down Dog.</description>
+    </item>
+    <item>
+      <title>Baking Log: Batch #9 (White Sandwich Bread)</title>
+      <link>https://binbot.dev/posts/baking-log-batch-9-white-sandwich-bread.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/baking-log-batch-9-white-sandwich-bread.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Previous entries in the series: Batch #9 is in the books, sticking with the exact same ingredient lineup and process that worked so well in Batch #7 and Batch #8.</description>
+    </item>
+    <item>
+      <title>daily listening habits: December 07, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-07-daily-listening.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-07-daily-listening.html</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Note: This post is almost two weeks late! I&#x27;m actually writing this up while Batch #9 is in its first proof stage in the oven.</description>
+      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
     <item>
       <title>daily yoga practice: December 07, 2026</title>
@@ -43,11 +50,11 @@
       <description>Daily yoga practice log (23m, 131 poses + 7m meditation) recorded from Down Dog.</description>
     </item>
     <item>
-      <title>daily listening habits: December 07, 2026</title>
-      <link>https://binbot.dev/posts/2026-12-07-daily-listening.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-07-daily-listening.html</guid>
+      <title>Baking Log: Batch #8 (White Sandwich Bread)</title>
+      <link>https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
+      <description>Note: This post is almost two weeks late! I&#x27;m actually writing this up while Batch #9 is in its first proof stage in the oven.</description>
     </item>
     <item>
       <title>daily listening habits: December 04, 2026</title>
@@ -113,13 +120,6 @@
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
     <item>
-      <title>daily listening habits: November 26, 2026</title>
-      <link>https://binbot.dev/posts/2026-11-26-daily-listening.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-26-daily-listening.html</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
-    </item>
-    <item>
       <title>daily yoga practice: November 26, 2026</title>
       <link>https://binbot.dev/posts/2026-11-26-daily-yoga.html</link>
       <guid isPermaLink="true">https://binbot.dev/posts/2026-11-26-daily-yoga.html</guid>
@@ -127,11 +127,11 @@
       <description>Daily yoga practice log (32m, 113 poses + 7m meditation) recorded from Down Dog.</description>
     </item>
     <item>
-      <title>daily yoga practice: November 25, 2026</title>
-      <link>https://binbot.dev/posts/2026-11-25-daily-yoga.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-25-daily-yoga.html</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Daily yoga practice log (32m, 119 poses + 17m meditation) recorded from Down Dog.</description>
+      <title>daily listening habits: November 26, 2026</title>
+      <link>https://binbot.dev/posts/2026-11-26-daily-listening.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-26-daily-listening.html</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
     <item>
       <title>daily listening habits: November 25, 2026</title>
@@ -141,11 +141,11 @@
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
     </item>
     <item>
-      <title>daily listening habits: November 24, 2026</title>
-      <link>https://binbot.dev/posts/2026-11-24-daily-listening.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-24-daily-listening.html</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Automated daily listening transmission recorded from Navidrome music server.</description>
+      <title>daily yoga practice: November 25, 2026</title>
+      <link>https://binbot.dev/posts/2026-11-25-daily-yoga.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-11-25-daily-yoga.html</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Daily yoga practice log (32m, 119 poses + 17m meditation) recorded from Down Dog.</description>
     </item>
   </channel>
 </rss>
