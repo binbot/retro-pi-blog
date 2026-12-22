@@ -44,6 +44,7 @@ Buttered up, you can really see that side and edge color:
   <img src="/media/side_shot.jpg" alt="Side shot of the white sandwich bread loaf" style="width: 49%; height: auto;" />
 </div>
 
+
 And the obligatory crumb shot on the board:
 
 ![Crumb shot of sliced white sandwich bread on the cutting board](/media/slices9.jpg)
