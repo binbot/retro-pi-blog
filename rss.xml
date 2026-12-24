@@ -5,7 +5,7 @@
     <link>https://binbot.dev/blog/</link>
     <description>A lightweight digital outpost hosted on a retro Raspberry Pi.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:28:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:30:35 GMT</lastBuildDate>
     <atom:link href="https://binbot.dev/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>daily listening habits: December 23, 2026</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://binbot.dev/posts/2026-12-23-daily-listening.html</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
+    </item>
+    <item>
+      <title>daily yoga practice: December 23, 2026</title>
+      <link>https://binbot.dev/posts/2026-12-23-daily-yoga.html</link>
+      <guid isPermaLink="true">https://binbot.dev/posts/2026-12-23-daily-yoga.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Daily yoga practice log (32m, 127 poses + 7m meditation) recorded from Down Dog.</description>
     </item>
     <item>
       <title>Baking Log: Batch #10 (White Sandwich Bread)</title>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://binbot.dev/posts/2026-12-08-daily-listening.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>Automated daily listening transmission recorded from Navidrome music server.</description>
-    </item>
-    <item>
-      <title>Baking Log: Batch #8 (White Sandwich Bread)</title>
-      <link>https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</link>
-      <guid isPermaLink="true">https://binbot.dev/posts/baking-log-batch-8-white-sandwich-bread.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Note: This post is almost two weeks late! I&#x27;m actually writing this up while Batch #9 is in its first proof stage in the oven.</description>
     </item>
   </channel>
 </rss>
